@@ -1,0 +1,148 @@
+
+.site-header {
+    width: 100%;
+    background: #fff8f0;
+    border-bottom: 1px solid #ead9c9;
+    position: relative;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1400px;
+    height: 88px;
+    margin: auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.header-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.header-logo img {
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Navigation */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-nav a {
+    color: #38251c;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.header-nav a:hover {
+    color: #a52b25;
+}
+
+/* Bulk Enquiry highlight */
+.header-nav .bulk-nav {
+    background: #3b2118;
+    color: #fff8f0;
+    padding: 11px 19px;
+    border-radius: 30px;
+}
+
+.header-nav .bulk-nav:hover {
+    background: #a52b25;
+    color: #fff;
+}
+
+/* Active page */
+.header-nav a.active:not(.bulk-nav) {
+    color: #a52b25;
+}
+
+/* Get in Touch */
+.header-cta {
+    border: 1px solid #6d4a35;
+    border-radius: 30px;
+    padding: 11px 19px;
+    color: #3b2118;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.header-cta:hover {
+    background: #3b2118;
+    color: #fff8f0;
+}
+
+.header-cta span {
+    margin-left: 7px;
+}
+
+/* Mobile menu button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 23px;
+    height: 2px;
+    background: #3b2118;
+    margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+
+    .header-container {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .header-logo img {
+        width: 100px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header-cta {
+        display: none;
+    }
+
+    .header-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff8f0;
+        padding: 22px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid #ead9c9;
+    }
+
+    .header-nav.show {
+        display: flex;
+    }
+}

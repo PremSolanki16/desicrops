@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bulk Enquiry | Desi Crops</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Paytone+One&family=Kalam:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="bulk-enquiry.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <a href="index.html" class="brand-logo">
+        <img src="assets/logoo.png" alt="Desi Crops">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+    </button>
+
+   
+<nav class="navigation" id="navigation">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="bulk-enquiry.html" class="active">Bulk Enquiry</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+
+    <a href="#enquiryForm" class="header-cta">
+        Get in Touch <span>↗</span>
+    </a>
+
+</header>
+
+
+<main>
+
+    <!-- HERO + FORM -->
+    <section class="bulk-hero">
+
+        <!-- LEFT CONTENT -->
+        <div class="bulk-intro">
+
+            <span class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                LET'S DO BUSINESS
+            </span>
+
+            <h1>
+                Bulk orders.<br>
+                <span>Better</span><br>
+                partnerships.
+            </h1>
+
+            <p class="intro-description">
+                Bringing Desi Crops to your store, business or
+                customers? Tell us what you need. Let's make
+                something crunchy happen.
+            </p>
+
+            <div class="intro-sticker">
+                GOOD BUSINESS.<br>
+                GREAT SNACKS!
+                <span>✳</span>
+            </div>
+
+            <div class="bulk-benefits">
+
+                <div class="benefit-item">
+                    <span class="benefit-icon">↗</span>
+                    <div>
+                        <strong>Direct Support</strong>
+                        <small>Talk to our team</small>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <span class="benefit-icon">▦</span>
+                    <div>
+                        <strong>Bulk Orders</strong>
+                        <small>Flexible quantities</small>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <span class="benefit-icon">✓</span>
+                    <div>
+                        <strong>Easy Enquiry</strong>
+                        <small>Quick WhatsApp connect</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORM -->
+        <div class="form-card" id="enquiryForm">
+
+            <div class="form-heading">
+                <span class="form-kicker">LET'S GET STARTED</span>
+
+                <h2>
+                    Send a <span>Bulk Enquiry.</span>
+                </h2>
+
+                <p>
+                    Share a few details and we'll get back to you.
+                </p>
+            </div>
+
+
+            <form id="bulkForm">
+
+                <!-- NAME + BUSINESS -->
+                <div class="form-grid">
+
+                    <div class="form-field">
+                        <label for="fullName">Full Name <span>*</span></label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-field">
+                        <label for="businessName">Business Name <span>*</span></label>
+                        <input
+                            type="text"
+                            id="businessName"
+                            name="businessName"
+                            placeholder="Enter your business name"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- INQUIRY TYPE -->
+                    <div class="form-field">
+                        <label for="inquiryType">Inquiry Type <span>*</span></label>
+
+                        <select id="inquiryType" name="inquiryType" required>
+                            <option value="">Select inquiry type</option>
+                            <option value="Retail Store">Retail Store</option>
+                            <option value="Distributor">Distributor</option>
+                            <option value="Corporate Gifting">Corporate Gifting</option>
+                            <option value="Others">Others</option>
+                        </select>
+                    </div>
+
+
+                    <!-- CITY -->
+                    <div class="form-field">
+                        <label for="city">City <span>*</span></label>
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="Enter your city"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="form-field">
+                        <label for="phone">Mobile / WhatsApp Number <span>*</span></label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+91 Enter mobile number"
+                            pattern="[0-9+\-\s()]{10,18}"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-field">
+                        <label for="email">Email Address <span>*</span></label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                
+<div class="form-field flavor-field">
+
+    <label for="flavourDropdown">
+        Flavours of Interest <span>*</span>
+    </label>
+
+    <details class="flavour-dropdown" id="flavourDropdown">
+
+        <summary id="flavourSummary">
+            Select flavours of interest
+        </summary>
+
+        <div class="flavour-options">
+
+            <label>
+                <input type="checkbox" id="allFlavours" value="All Flavours">
+                <span>All Flavours</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Cream & Onion">
+                <span>Cream & Onion</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Cheese & Chilli">
+                <span>Cheese & Chilli</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Peri Peri">
+                <span>Peri Peri</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Pudina">
+                <span>Pudina</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Korean Masala">
+                <span>Korean Masala</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Chakna">
+                <span>Chakna</span>
+            </label>
+
+            <label>
+                <input type="checkbox" name="flavours" value="Himalayan Pink Salt & Pepper">
+                <span>Himalayan Pink Salt & Pepper</span>
+            </label>
+
+        </div>
+
+    </details>
+
+    <small class="field-error" id="flavourError">
+        Please select at least one flavour.
+    </small>
+
+</div>
+
+
+
+                <!-- QUANTITY -->
+                <div class="form-field quantity-field">
+
+                    <label for="quantity">
+                        Approx. Quantity <span>*</span>
+                    </label>
+
+                    <select id="quantity" name="quantity" required>
+                        <option value="">Select quantity</option>
+                        <option value="Up to 50">Up to 50</option>
+                        <option value="50 to 100">50 to 100</option>
+                        <option value="100 to 300">100 to 300</option>
+                        <option value="300 to 500">300 to 500</option>
+                        <option value="500 to 1000">500 to 1000</option>
+                        <option value="1000+">1000+</option>
+                    </select>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+                <div class="form-field message-field">
+
+                    <label for="message">
+                        Your Message <small>(Optional)</small>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us about your requirements, order details or anything else..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- WHATSAPP BUTTON -->
+                <button type="submit" class="whatsapp-button">
+                    <span class="whatsapp-icon">◉</span>
+                    Send Inquiry on WhatsApp
+                    <span class="button-arrow">↗</span>
+                </button>
+
+                <p class="form-note">
+                    <span>✳</span> Your enquiry will be shared directly with our team on WhatsApp.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOTTOM BUSINESS STRIP -->
+    <section class="business-strip">
+
+        <div class="business-strip-heading">
+            <span>WHO CAN PARTNER?</span>
+            <h2>Let's grow together.</h2>
+        </div>
+
+        <div class="business-types">
+
+            <div class="business-type">
+                <span>01</span>
+                <strong>Retail Stores</strong>
+            </div>
+
+            <div class="business-type">
+                <span>02</span>
+                <strong>Distributors</strong>
+            </div>
+
+            <div class="business-type">
+                <span>03</span>
+                <strong>Corporate Gifting</strong>
+            </div>
+
+            <div class="business-type">
+                <span>04</span>
+                <strong>Other Businesses</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <a href="desicrops.html" class="footer-logo">
+            <img src="assets/logoo.png" alt="Desi Crops">
+        </a>
+
+        <p>Good snacks. Great moods. That's the Desi Crops way.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="bulk-enquiry.html">Bulk Enquiry</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Desi Crops. All rights reserved.</span>
+        <span>MADE FOR THE LOVE OF SNACKING.</span>
+    </div>
+
+</footer>
+
+
+<script src="bulk-enquiry.js"></script>
+
+</body>
+</html>
